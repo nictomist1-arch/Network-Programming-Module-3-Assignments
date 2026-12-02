@@ -12,12 +12,30 @@ Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GameServer", "RockPaperScis
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GameClient", "RockPaperScissors\GameClient.vcxproj", "{02B50E07-1C5A-425F-9BA7-32A435424183}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketChatServer", "Module02\SocketChatServer\SocketChatServer.csproj", "{4854853E-79B2-4DAD-8F57-0FFF7B393195}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketChatClient", "Module02\SocketChatClient\SocketChatClient.csproj", "{968CCE67-7FFF-47F3-9D6D-14B081B62B9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomsChat", "Module04\RoomsChat\RoomsChat.csproj", "{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
 		Release|x64 = Release|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Debug|x64.Build.0 = Debug|Any CPU
+		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Release|x64.ActiveCfg = Release|Any CPU
+		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Release|x64.Build.0 = Release|Any CPU
+		{968CCE67-7FFF-47F3-9D6D-14B081B62B9C}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{968CCE67-7FFF-47F3-9D6D-14B081B62B9C}.Debug|x64.Build.0 = Debug|Any CPU
+		{968CCE67-7FFF-47F3-9D6D-14B081B62B9C}.Release|x64.ActiveCfg = Release|Any CPU
+		{968CCE67-7FFF-47F3-9D6D-14B081B62B9C}.Release|x64.Build.0 = Release|Any CPU
+		{4854853E-79B2-4DAD-8F57-0FFF7B393195}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4854853E-79B2-4DAD-8F57-0FFF7B393195}.Debug|x64.Build.0 = Debug|Any CPU
+		{4854853E-79B2-4DAD-8F57-0FFF7B393195}.Release|x64.ActiveCfg = Release|Any CPU
+		{4854853E-79B2-4DAD-8F57-0FFF7B393195}.Release|x64.Build.0 = Release|Any CPU
 		{1001309A-CEBA-454E-88FA-C59182584BFC}.Debug|x64.ActiveCfg = Debug|Any CPU
 		{1001309A-CEBA-454E-88FA-C59182584BFC}.Debug|x64.Build.0 = Debug|Any CPU
 		{1001309A-CEBA-454E-88FA-C59182584BFC}.Release|x64.ActiveCfg = Release|Any CPU
