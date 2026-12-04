@@ -18,12 +18,24 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SocketChatClient", "Module0
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RoomsChat", "Module04\RoomsChat\RoomsChat.csproj", "{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebSearch", "Module05\WebSearch\WebSearch.csproj", "{24835117-ABD9-4C6C-A314-769EF17A8AAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherMovies", "Module05\WeatherMovies\WeatherMovies.csproj", "{345785D6-2E92-4C45-BE19-04D9355BA9D9}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|x64 = Debug|x64
 		Release|x64 = Release|x64
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{345785D6-2E92-4C45-BE19-04D9355BA9D9}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{345785D6-2E92-4C45-BE19-04D9355BA9D9}.Debug|x64.Build.0 = Debug|Any CPU
+		{345785D6-2E92-4C45-BE19-04D9355BA9D9}.Release|x64.ActiveCfg = Release|Any CPU
+		{345785D6-2E92-4C45-BE19-04D9355BA9D9}.Release|x64.Build.0 = Release|Any CPU
+		{24835117-ABD9-4C6C-A314-769EF17A8AAF}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{24835117-ABD9-4C6C-A314-769EF17A8AAF}.Debug|x64.Build.0 = Debug|Any CPU
+		{24835117-ABD9-4C6C-A314-769EF17A8AAF}.Release|x64.ActiveCfg = Release|Any CPU
+		{24835117-ABD9-4C6C-A314-769EF17A8AAF}.Release|x64.Build.0 = Release|Any CPU
 		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Debug|x64.ActiveCfg = Debug|Any CPU
 		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Debug|x64.Build.0 = Debug|Any CPU
 		{3EE43470-A1D2-4B77-8AE1-E46795D9BD67}.Release|x64.ActiveCfg = Release|Any CPU
